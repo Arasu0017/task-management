@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "id": "cf78e0bd-04e1-46a4-8b7d-fa462133afc1",
+      "username": "testuser",
+      "hashedPassword": "13fc803e7cf6195fc029b6f63cb7cf04:013a19d353faaa5bdfea19956c29ee5aedcccddfed51db93a4d20440db5459c8accdf83b446a0067670277beaafe6adf4e2b85dae7c471246411bc70f67fe595"
+    }
+  ],
+  "tasks": []
+}
